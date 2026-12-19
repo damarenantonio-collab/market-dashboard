@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:59:36.246Z",
+  "updatedAt": "2026-12-19T15:14:40.009Z",
   "bonds": {
     "ntnb2035": {
       "key": "ntnb2035",
@@ -46735,6 +46735,16 @@
           "date": "2026-12-17",
           "taxaCompra": 7.46,
           "taxaVenda": 7.58
+        },
+        {
+          "date": "2026-12-18",
+          "taxaCompra": 7.39,
+          "taxaVenda": 7.51
+        },
+        {
+          "date": "2026-12-18",
+          "taxaCompra": 7.42,
+          "taxaVenda": 7.54
         }
       ]
     },
@@ -67212,6 +67222,16 @@
           "date": "2026-12-17",
           "taxaCompra": 7.09,
           "taxaVenda": 7.21
+        },
+        {
+          "date": "2026-12-18",
+          "taxaCompra": 7.15,
+          "taxaVenda": 7.27
+        },
+        {
+          "date": "2026-12-18",
+          "taxaCompra": 7.11,
+          "taxaVenda": 7.23
         }
       ]
     }
